@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+        }
+        .hero {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+        .section-padding {
+            padding: 60px 0;
+        }
+        .skill-item {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .skill-item i {
+            font-size: 3rem;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        .project-card {
+            margin-bottom: 30px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">My Portfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Welcome to My Portfolio</h1>
+                <p>MCA (DSCI) student and aspiring web developer focused on building responsive, user-friendly websites and continuously improving coding skills.</p>
+                <a href="#contact" class="btn btn-light btn-lg">Get In Touch</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h2>About Me</h2>
+                        <p>An MCA (DSCI) student and aspiring web developer with a strong interest in building responsive and user-friendly websites.
+Possesses basic knowledge of coding and modern web technologies.
+Focused on continuous learning and skill enhancement.</p>
+                        <p>Motivated to grow and apply technical knowledge in real-world projects.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="WhatsApp Image 2025-12-30 at 21.33.47 (1).jpeg" alt="Profile Image" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding">
+            <div class="container">
+                <h2 class="text-center mb-5">My Skills</h2>
+                <div class="row">
+                    <div class="col-md-4 skill-item">
+                        <i class="fas fa-code"></i>
+                        <h4>HTML/CSS</h4>
+                        <p>Proficient in creating semantic and responsive layouts.</p>
+                    </div>
+                    <div class="col-md-4 skill-item">
+                        <i class="fab fa-js-square"></i>
+                        <h4>JavaScript</h4>
+                        <p>Experienced in dynamic web development and interactivity.</p>
+                    </div>
+                    <div class="col-md-4 skill-item">
+                        <i class="fab fa-bootstrap"></i>
+                        <h4>Bootstrap</h4>
+                        <p>Skilled in using Bootstrap for rapid, responsive design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5">My Projects</h2>
+                <div class="row">
+                    <div class="col-md-6 project-card">
+                        <div class="card">
+                            <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Project 1</h5>
+                                <p class="card-text">A responsive e-commerce website built with HTML, CSS, and JavaScript.</p>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 project-card">
+                        <div class="card">
+                            <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Project 2</h5>
+                                <p class="card-text">A portfolio website using Bootstrap for responsive design.</p>
+                                <a href="#" class="btn btn-primary">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <h2 class="text-center mb-5">Contact Me</h2>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h4>Get in Touch</h4>
+                        <p>Feel free to reach out for collaborations or inquiries.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-envelope"></i> rakshithabalija@gmail.com</li>
+                            <li><i class="fas fa-phone"></i> +91 6363614383</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Hassan, India</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome for icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
